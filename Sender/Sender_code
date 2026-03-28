@@ -5,7 +5,7 @@ import queue
 import requests
 from ultralytics import YOLO
 
-# ================= THINGSPEAK CONFIG =================
+# ================= THINGSPEAK CONFIG ===============
 WRITE_API_KEY = "30KU7TJ41IYEQOK2"
 THINGSPEAK_URL = "https://api.thingspeak.com/update"
 
